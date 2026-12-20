@@ -1,4 +1,7 @@
+# RISC8 8-Bit CPU + UART System
+
 This repository documents an 8-bit RISC8 processor connected to a UART transmitter and receiver. The project covers Verilog RTL design, functional simulation, synthesis, static timing analysis (STA), and physical design.
+
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/1be4a820-ee4c-4db9-9421-cfab48b7c521" />
 
 ## 1. Project Overview
